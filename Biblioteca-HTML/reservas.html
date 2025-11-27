@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservas</title>
+    <link rel="stylesheet" href="reservas.css">
+</head>
+<body>
+
+<header>
+    <nav>
+      <ul>
+        <li><a href="menu.html" id="one">Início</a></li>
+        <li><a href="salas.html" id="two">Salas</a></li>
+        <li><a href="alunos.html" id="tree">Alunos</a></li>
+        <li><a href="reservas.html" id="four">Reservas</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+<section>
+    <h2>Fazer Reserva</h2>
+    <form>
+        <input type="text" placeholder="ID" required>
+        <input type="text" placeholder="Sala" required>
+        <input type="date" required>
+        <input type="time" required>
+        <button>Reservar</button>
+    </form>
+</section>
+
+<section>
+    <h2>Reservas Realizadas</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Data</th>
+                <th>Hora</th>
+                <th>Aluno</th>
+                <th>Sala</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>20/11/2025</td>
+                <td>14:00</td>
+                <td>Ragatanga</td>
+                <td>101</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>20/11/2025</td>
+                <td>15:00</td>
+                <td>Luis Scorcer</td>
+                <td>202</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+</body>
+</html>
